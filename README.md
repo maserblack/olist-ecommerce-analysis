@@ -1,5 +1,7 @@
 # Olist E-Commerce Analysis
 
+**Project date:** 28 October 2026
+
 An end-to-end e-commerce analytics project using the Olist Brazilian e-commerce dataset. The project explores order, sales, payment, review, and delivery patterns, and includes a notebook focused on predicting late deliveries using information available when an order is placed.
 
 ## Project Structure
